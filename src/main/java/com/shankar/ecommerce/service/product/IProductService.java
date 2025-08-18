@@ -2,6 +2,7 @@ package com.shankar.ecommerce.service.product;
 
 import java.util.List;
 
+import com.shankar.ecommerce.dto.ProductDto;
 import com.shankar.ecommerce.model.Product;
 import com.shankar.ecommerce.request.AddProductRequest;
 import com.shankar.ecommerce.request.UpdateProductRequest;
@@ -29,4 +30,7 @@ public interface IProductService {
 
     Long countProductsByBrandAndName(String brand, String name);
 
+    List<ProductDto> getConvertedProducts(List<Product> products);
+
+    ProductDto convertToDto(Product product);
 }
