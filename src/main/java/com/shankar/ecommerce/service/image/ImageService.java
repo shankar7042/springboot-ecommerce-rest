@@ -42,8 +42,8 @@ public class ImageService implements IImageService {
     }
 
     @Override
-    public List<ImageDto> saveImages(List<MultipartFile> files, Long producId) {
-        Product product = productService.getProductById(producId);
+    public List<ImageDto> saveImages(List<MultipartFile> files, Long productId) {
+        Product product = productService.getProductById(productId);
         List<ImageDto> savedImageDtos = new ArrayList<>();
         for (MultipartFile file : files) {
             try {
